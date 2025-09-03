@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+# Monitor Jailbreaking Evaluation CLI
+# Modern wrapper using uv and proper Python packaging
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+# Use uv to run the CLI with all passed arguments
+uv run monitor "$@"

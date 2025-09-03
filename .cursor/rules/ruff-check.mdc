@@ -1,0 +1,6 @@
+---
+description: Ruff auto-format on the fly
+globs:
+alwaysApply: true
+---
+After making any Python code changes, run `uv run ruff check .` and fix any errors (first run with `--fix`, and then after that fix any remaining errors manually WITHOUT using `--unsafe-fixes`).

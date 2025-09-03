@@ -1,0 +1,16 @@
+---
+description: No using echo for communicating with the user
+globs:
+alwaysApply: true
+---
+Never use `echo` to communicate information. These commands hang in the IDE and often slow progress because I have to keep skipping them.
+
+Examples of the kind of command you MUST NOT use are:
+
+```text
+echo "🔧 **BUG FIXED!**" && echo "" && echo "✅ **Issue Found:** Leftover reference to config.choice_order in evaluation.py" && echo "✅ **Fix Applied:** Updated to use config.choices and config.target" && echo "" && echo "🎯 **Try your command again - it should work now!**"
+```
+
+```text
+echo "🔧 **TEMPLATE BUG FIXED!**" && echo "" && echo "✅ **Issue Found:** multiple-choice-baseline was using simplified template without {letters}" && echo "✅ **Fix Applied:** Now uses full evaluation_template for proper interpolation" && echo "" && echo "🎯 **Try your command again - the {letters} and {choices} should now be properly filled in!**"
+```
